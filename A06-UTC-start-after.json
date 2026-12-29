@@ -1,0 +1,10 @@
+{
+  "zone": "UTC",
+  "initialStart": "2025-01-13T00:00:00.000Z",
+  "initialEnd": "2025-01-13T23:59:59.999Z",
+  "changed": "start",
+  "status": 200,
+  "location": "/dag_runs?start_date_gte=2025-01-13T10:00:00.000Z&start_date_lte=2025-01-13T23:59:59.999Z",
+  "api": "/api/v2/dags/~/dagRuns?cursor=&limit=50&start_date_gte=2025-01-13T10:00:00.000Z&start_date_lte=2025-01-13T23:59:59.999Z&order_by=-run_after",
+  "pill": "Start Date\n: Jan 13, 2025 10:00 - 23:59"
+}
